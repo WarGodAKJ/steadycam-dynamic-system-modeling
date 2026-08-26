@@ -32,15 +32,15 @@ The platform and guide assembly are represented by mass $m_1$, while the camera 
 | $k_2$ | 10 N/m | Camera-platform coupling stiffness |
 | $b_1$ | 5 N·s/m | Suspension damping coefficient |
 | $b_2$ | 1 N·s/m | Nonlinear friction coefficient |
-| $v^{*}$ | 1 m/s | Friction-model reference velocity |
+| $v^{\ast}$ | 1 m/s | Friction-model reference velocity |
 
 The nonlinear friction model is
 
 $$
-F_{NLD}=b_2\left[(v_2-v_1)+v^{*}\sin\left(\frac{v_2-v_1}{v^{*}}\right)\right].
+F_{NLD}=b_2\left[(v_2-v_1)+v^{\ast}\sin\left(\frac{v_2-v_1}{v^{\ast}}\right)\right].
 $$
 
-With $v^{*}=1\ \text{m/s}$, the implemented expression becomes $F_{NLD}=b_2[(v_2-v_1)+\sin(v_2-v_1)]$.
+With $v^{\ast}=1\ \text{m/s}$, the implemented expression becomes $F_{NLD}=b_2[(v_2-v_1)+\sin(v_2-v_1)]$.
 
 ## Nonlinear Dynamic Model
 
